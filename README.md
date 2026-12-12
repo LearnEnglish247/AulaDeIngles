@@ -4,7 +4,7 @@ Public site for **Aula de Inglés Nava**: one quiet study room in a private home
 
 ## Live site
 
-- Homepage: slim top bar (logo, short links, one button — «Pide información»), single-column editorial layout, and an illustrative classroom image labelled «Así será el aula (imagen ilustrativa)» until a real photo of the finished room replaces it.
+- Homepage: slim top bar (logo, short links, one button — «Pide información»), single-column editorial layout, and an illustrative classroom image until a real photo of the finished room replaces it.
 - The fixed sidebar and the stock classroom photo are no longer used. The existing logo and the core palette stay: navy `#023C78`, ink `#022F5E`, burgundy `#8F1731`, gold `#D4A63A`, cream `#F7F4EF`.
 - Fonts: Libre Baskerville + Inter, self-hosted under `assets/fonts/` (no Google Fonts).
 - Logo in the bar: `assets/logo-mobile-banner.png` (same mark as `assets/logo-sidebar.png`).

@@ -14,7 +14,7 @@ One quiet study room in a private home in Nava. Groups of at most four students,
 
 ## Locks lifted
 
-The fixed 220px sidebar and the stock classroom photo are no longer part of the site. The logo and the core palette stay. The hero shows an illustrative classroom image (`assets/aula-preview.webp`), captioned «Así será el aula (imagen ilustrativa)», until a real photo of the finished room replaces it.
+The fixed 220px sidebar and the stock classroom photo are no longer part of the site. The logo and the core palette stay. The hero shows an illustrative classroom image (`assets/aula-preview.webp`) until a real photo of the finished room replaces it.
 
 ## Hard rules
 

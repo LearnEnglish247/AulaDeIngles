@@ -84,20 +84,9 @@ h3{font-size:1.22rem;margin:0 0 8px}
 .room-frame{
   margin:36px 0 0;background:#fff;
   border:1px solid var(--line);border-top:4px solid var(--gold);
-  border-radius:28px;padding:12px 12px 16px;box-shadow:var(--shadow)
+  border-radius:28px;padding:12px;box-shadow:var(--shadow)
 }
 .room-frame img{width:100%;height:auto;border-radius:18px;background:var(--mist)}
-.room-frame figcaption{
-  display:flex;align-items:center;justify-content:center;gap:12px;
-  margin:14px 8px 2px;
-  font-family:'Libre Baskerville',Georgia,serif;
-  font-size:1.02rem;color:var(--navy);text-align:center
-}
-.room-frame figcaption > span{min-width:0}
-.room-frame .caption-note{white-space:nowrap}
-.room-frame figcaption:before,.room-frame figcaption:after{
-  content:'';width:28px;height:1px;background:var(--gold);flex:0 0 28px
-}
 
 .steps-band{background:var(--mist);border-bottom:1px solid var(--line);padding:64px 0;scroll-margin-top:calc(var(--header) + 12px)}
 .steps{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -278,8 +267,6 @@ h3{font-size:1.22rem;margin:0 0 8px}
   .site-nav .nav-link{width:auto}
   .cta-row{flex-direction:column}
   .brand img{height:46px}
-  .room-frame figcaption{font-size:.95rem}
-  .room-frame figcaption:before,.room-frame figcaption:after{width:16px;flex-basis:16px}
   .form-frame,.form-shell.contact-form-only .form-frame,.form-shell.level-shell .form-frame{min-height:760px;height:760px}
   .cal-shell .cal-inline{min-height:520px;height:520px}
   .sticky-mobile-cta .btn{font-size:.84rem;padding:12px 8px}
