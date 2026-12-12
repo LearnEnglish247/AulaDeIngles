@@ -8,6 +8,24 @@
 const CANONICAL_HOST = "englishstudy.club";
 const HSTS = "max-age=31556952";
 
+// Retired public pages. The chess evening does not belong in a home studio,
+// and the old centre stub now points at the study-room section.
+const LEGACY = new Map([
+  ["/noche-de-ajedrez", "/"],
+  ["/noche-de-ajedrez/", "/"],
+  ["/noche-de-ajedrez/index.html", "/"],
+  ["/la-academia", "/#espacio"],
+  ["/la-academia/", "/#espacio"],
+  ["/la-academia/index.html", "/#espacio"],
+]);
+
+export function legacyTarget(url) {
+  const path = url.pathname;
+  const dest = LEGACY.get(path) || LEGACY.get(path.replace(/\/index\.html$/, "/"));
+  if (!dest) return null;
+  return new URL(dest, url).toString();
+}
+
 function withHsts(res) {
   // Assets answer /clases with a 307 to /clases/; GitHub Pages used a 301.
   if (res.status === 307) {
@@ -32,8 +50,12 @@ export default {
     if (isSiteHost && (url.protocol === "http:" || url.hostname !== CANONICAL_HOST)) {
       url.protocol = "https:";
       url.hostname = CANONICAL_HOST;
-      return Response.redirect(url.toString(), 301);
+      const legacy = legacyTarget(url);
+      return Response.redirect(legacy || url.toString(), 301);
     }
+
+    const legacy = legacyTarget(url);
+    if (legacy) return Response.redirect(legacy, 301);
 
     // GitHub Pages served /aviso-legal.html and /clases/index.html directly.
     // Workers assets would 307 them to /aviso-legal and /clases/, so look up the
