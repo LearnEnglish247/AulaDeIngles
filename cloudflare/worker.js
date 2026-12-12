@@ -35,6 +35,20 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    // Unpublished paths from the one-room pivot. The HTML stubs mirror this
+    // for local preview; the Worker sends the real 301.
+    const retired = {
+      "/noche-de-ajedrez": "/",
+      "/noche-de-ajedrez/": "/",
+      "/la-academia": "/#espacio",
+      "/la-academia/": "/#espacio",
+      "/la-academia/index.html": "/#espacio",
+      "/noche-de-ajedrez/index.html": "/",
+    };
+    if (retired[url.pathname]) {
+      return Response.redirect(new URL(retired[url.pathname], url.origin).toString(), 301);
+    }
+
     // GitHub Pages served /aviso-legal.html and /clases/index.html directly.
     // Workers assets would 307 them to /aviso-legal and /clases/, so look up the
     // clean path and return that file with a 200 at the .html URL.

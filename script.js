@@ -1,22 +1,20 @@
 const toggle=document.querySelector('.menu-toggle');
 const panel=document.querySelector('.mobile-panel');
 if(toggle&&panel){
-  toggle.addEventListener('click',()=>{
-    const open=panel.classList.toggle('open');
+  const setOpen=open=>{
+    panel.classList.toggle('open',open);
     toggle.setAttribute('aria-expanded',String(open));
     document.body.classList.toggle('menu-open',open);
-  });
-  panel.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
-    panel.classList.remove('open');
-    toggle.setAttribute('aria-expanded','false');
-    document.body.classList.remove('menu-open');
-  }));
+  };
+  toggle.addEventListener('click',()=>setOpen(!panel.classList.contains('open')));
+  panel.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));
   document.addEventListener('click',e=>{
     if(panel.classList.contains('open')&&!panel.contains(e.target)&&!toggle.contains(e.target)){
-      panel.classList.remove('open');
-      toggle.setAttribute('aria-expanded','false');
-      document.body.classList.remove('menu-open');
+      setOpen(false);
     }
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape') setOpen(false);
   });
 }
 
@@ -24,8 +22,12 @@ if(document.querySelector('.sticky-mobile-cta')){
   document.body.classList.add('has-sticky-cta');
 }
 
+if(location.hash==='#centro'){
+  history.replaceState(null,'','#espacio');
+}
+
 (function(){
-  const links=[...document.querySelectorAll('.side-link[data-section]')];
+  const links=[...document.querySelectorAll('.nav-link[data-section]')];
   if(!links.length) return;
   const ids=links.map(l=>l.getAttribute('data-section'));
   const sections=ids.map(id=>document.getElementById(id)).filter(Boolean);
@@ -49,23 +51,19 @@ if(document.querySelector('.sticky-mobile-cta')){
 
   sections.forEach(s=>io.observe(s));
 
-  if(location.hash){
-    const id=location.hash.slice(1);
-    if(ids.includes(id)) setActive(id);
-  } else {
-    setActive(ids[0]);
-  }
+  const hash=location.hash.slice(1);
+  if(ids.includes(hash)) setActive(hash);
 
   document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach(a=>{
     a.addEventListener('click',e=>{
       const href=a.getAttribute('href')||'';
-      const hash=href.includes('#')?href.split('#')[1]:'';
-      const target=hash&&document.getElementById(hash);
-      if(target && (href.startsWith('#') || (href.startsWith('/#') && location.pathname==='/'))){
+      const id=href.includes('#')?href.split('#')[1]:'';
+      const target=id&&document.getElementById(id);
+      if(target && (href.startsWith('#') || (href.startsWith('/#') && (location.pathname==='/'||location.pathname==='/index.html')))){
         e.preventDefault();
         target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
-        history.pushState(null,'','#'+hash);
-        setActive(hash);
+        history.pushState(null,'','#'+id);
+        if(ids.includes(id)) setActive(id);
       }
     });
   });
