@@ -93,6 +93,8 @@ h3{font-size:1.22rem;margin:0 0 8px}
   font-family:'Libre Baskerville',Georgia,serif;
   font-size:1.02rem;color:var(--navy);text-align:center
 }
+.room-frame figcaption > span{min-width:0}
+.room-frame .caption-note{white-space:nowrap}
 .room-frame figcaption:before,.room-frame figcaption:after{
   content:'';width:28px;height:1px;background:var(--gold);flex:0 0 28px
 }
