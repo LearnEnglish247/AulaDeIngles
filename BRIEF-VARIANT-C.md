@@ -29,5 +29,5 @@ The fixed 220px sidebar and the stock classroom photo are no longer part of the 
 ## Function
 
 1. Homepage sections: hero, cómo funciona, el espacio, clases, metodología, precios, dónde, FAQ, contacto.
-2. Google Form on `/prueba-de-nivel/`. Contact is email, WhatsApp, and a 15-minute Cal.com call.
+2. Google Form on `/prueba-de-nivel/`. Contact is email, WhatsApp, and the Google Form.
 3. Prices: 45 €/mes (1 × 60 min), 75 €/mes (2 × 60 min), 25 €/hora individual, business English online 30 €/hora individual and 50 €/hora for a team of 2–4.

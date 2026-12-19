@@ -10,7 +10,7 @@ Public site for **Aula de Inglés Nava**: one quiet study room in a private home
 - Logo in the bar: `assets/logo-mobile-banner.png` (same mark as `assets/logo-sidebar.png`).
 - Public email: `info@englishstudy.club` (see `ops/EMAIL-ROUTING.md`).
 - Public place name: **Nava**. The street address is given only when a place is confirmed. It is not on the marketing pages.
-- WhatsApp `644 852 762` stays public, for adults. Prueba de nivel: embedded Google Form. A 15-minute Cal.com call sits on the contact section.
+- WhatsApp `644 852 762` stays public, for adults. Prueba de nivel: embedded Google Form. Contact is email, WhatsApp, and the Google Form.
 - Business English is online. In-person groups are niños (6–11), jóvenes (12–17) and adultos (18+). There is no minimum group size and no enrolment fee.
 - Legal page: `/aviso-legal.html` is `noindex, nofollow`, linked only from the footer. It keeps the existing identification and does not add a home address. `/privacy.html` redirects there.
 - `/noche-de-ajedrez/` and `/la-academia/` redirect away. There is no shop.
