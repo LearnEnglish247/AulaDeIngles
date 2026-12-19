@@ -14,7 +14,7 @@ One quiet study room in a private home in Nava. Groups of at most four students,
 
 ## Locks lifted
 
-The fixed 220px sidebar and the stock classroom photo are no longer part of the site. The logo and the core palette stay. The hero shows an illustrative classroom image (`assets/aula-preview.webp`), captioned «Así será el aula (imagen ilustrativa)», until a real photo of the finished room replaces it.
+The fixed 220px sidebar and the stock classroom photo are no longer part of the site. The logo and the core palette stay. The hero shows an illustrative classroom image (`assets/aula-preview.webp`) until a real photo of the finished room replaces it.
 
 ## Hard rules
 
@@ -29,5 +29,5 @@ The fixed 220px sidebar and the stock classroom photo are no longer part of the 
 ## Function
 
 1. Homepage sections: hero, cómo funciona, el espacio, clases, metodología, precios, dónde, FAQ, contacto.
-2. Google Form on `/prueba-de-nivel/`. Contact is email, WhatsApp, and a 15-minute Cal.com call.
+2. Google Form on `/prueba-de-nivel/`. Contact is email, WhatsApp, and the Google Form.
 3. Prices: 45 €/mes (1 × 60 min), 75 €/mes (2 × 60 min), 25 €/hora individual, business English online 30 €/hora individual and 50 €/hora for a team of 2–4.
