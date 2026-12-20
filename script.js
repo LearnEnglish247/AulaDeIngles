@@ -1,5 +1,5 @@
 const toggle=document.querySelector('.menu-toggle');
-const panel=document.querySelector('#site-nav');
+const panel=document.querySelector('#mobile-panel');
 if(toggle&&panel){
   const setOpen=open=>{
     panel.classList.toggle('open',open);
@@ -22,7 +22,7 @@ if(document.querySelector('.sticky-mobile-cta')){
 }
 
 (function(){
-  const links=[...document.querySelectorAll('.nav-link[data-section]')];
+  const links=[...document.querySelectorAll('.side-link[data-section]')];
   if(!links.length) return;
   const ids=links.map(l=>l.getAttribute('data-section'));
   const watch=[...new Set(['inicio',...ids,'empezar'])];

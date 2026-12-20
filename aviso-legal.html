@@ -20,25 +20,33 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-v3.png?v=4">
   <link rel="manifest" href="/site.webmanifest?v=4">
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
-  <link rel="stylesheet" href="/styles.css?v=35">
+  <link rel="stylesheet" href="/styles.css?v=39">
 </head>
-<body class="legal-page">
+<body class="spa legal-page">
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="/#inicio"><img src="/assets/logo-mobile-banner.png" alt="Aula de Inglés Nava" width="475" height="210"></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
-    <nav class="site-nav" id="site-nav" aria-label="Principal">
-      <a class="nav-link" href="/#espacio">El espacio</a>
-      <a class="nav-link" href="/#clases">Clases</a>
-      <a class="nav-link" href="/#metodo">Método</a>
-      <a class="nav-link" href="/#precios">Precios</a>
-      <a class="nav-link" href="/#ubicacion">Dónde</a>
-      <a class="nav-link" href="/#faq">FAQ</a>
-      <a class="nav-cta btn btn-primary" href="/#empezar">Pide información</a>
-    </nav>
-  </div>
-</header>
+<div class="mobile-topbar"><div class="mobile-topbar-inner"><a class="mobile-brand" href="/#inicio" aria-label="Aula de Inglés Nava"><img src="/assets/logo-mobile-banner.png" srcset="/assets/logo-mobile-1x.png 190w, /assets/logo-mobile-2x.png 380w, /assets/logo-mobile-banner.png 475w" sizes="(max-width: 980px) min(158px, calc(100vw - 150px)), 158px" alt="Aula de Inglés Nava" width="475" height="210" decoding="async" fetchpriority="high"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-panel">Menú</button></div></div>
+<div class="mobile-panel" id="mobile-panel"><nav class="mobile-links" aria-label="Navegación móvil">
+<a href="/#espacio">El espacio</a>
+<a href="/#clases">Clases</a>
+<a href="/#metodo">Método</a>
+<a href="/#precios">Precios</a>
+<a href="/#ubicacion">Dónde</a>
+<a href="/#faq">FAQ</a>
+<a href="/#empezar">Pide información</a>
+</nav></div>
+<aside class="sidebar">
+  <a class="brand" href="/#inicio"><picture><source srcset="/assets/logo-sidebar.webp" type="image/webp"><img class="brand-logo" src="/assets/logo-sidebar.png" alt="Aula de Inglés Nava" width="541" height="822"></picture></a>
+  <nav class="side-menu" aria-label="Navegación principal">
+    <a class="side-link" href="/#espacio">El espacio</a>
+    <a class="side-link" href="/#clases">Clases</a>
+    <a class="side-link" href="/#metodo">Método</a>
+    <a class="side-link" href="/#precios">Precios</a>
+    <a class="side-link" href="/#ubicacion">Dónde</a>
+    <a class="side-link" href="/#faq">FAQ</a>
+  </nav>
+  <a class="side-cta" href="/#empezar">Pide información</a>
+  <div class="sidebar-footer"><a href="mailto:info@englishstudy.club">info@englishstudy.club</a><br>Nava · Asturias</div>
+</aside>
 <main class="main" id="contenido">
 <section class="section-legal"><div class="editorial">
 <h1>Aviso legal, privacidad y cookies</h1>
@@ -70,6 +78,6 @@
 </div>
 </div></section>
 </main>
-<script src="/script.js?v=8"></script>
+<script src="/script.js?v=9"></script>
 </body>
 </html>
