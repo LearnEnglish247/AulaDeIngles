@@ -2,7 +2,7 @@
 
 ## Live
 
-The public site is the one-room studio in Nava: groups of at most four, by appointment, slim top navigation, illustrated empty room. An older full-site snapshot remains on its own branch for reference. Legal pages, self-hosted fonts, and the contact form live on `main`.
+The public site is the one-room studio in Nava: groups of at most four, by appointment, stationary left-hand sidebar on desktop, compact horizontal header on mobile, illustrated empty room. An older full-site snapshot remains on its own branch for reference. Legal pages, self-hosted fonts, and the contact form live on `main`.
 
 ## Do not
 

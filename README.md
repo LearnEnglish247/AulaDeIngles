@@ -4,10 +4,10 @@ Public site for **Aula de Inglés Nava**: one quiet study room in a private home
 
 ## Live site
 
-- Homepage: slim top bar (logo, short links, one button — «Pide información»), single-column editorial layout, and an illustrative classroom image until a real photo of the finished room replaces it.
-- The fixed sidebar and the stock classroom photo are no longer used. The existing logo and the core palette stay: navy `#023C78`, ink `#022F5E`, burgundy `#8F1731`, gold `#D4A63A`, cream `#F7F4EF`.
+- Homepage: stationary left-hand sidebar on desktop (large vertical logo, short links, one button — «Pide información»), compact horizontal header on mobile, single-column editorial layout, and an illustrative classroom image until a real photo of the finished room replaces it.
+- The existing logo and the core palette stay: navy `#023C78`, ink `#022F5E`, burgundy `#8F1731`, gold `#D4A63A`, cream `#F7F4EF`.
 - Fonts: Libre Baskerville + Inter, self-hosted under `assets/fonts/` (no Google Fonts).
-- Logo in the bar: `assets/logo-mobile-banner.png` (same mark as `assets/logo-sidebar.png`).
+- Desktop logo: `assets/logo-sidebar.webp` / `assets/logo-sidebar.png`. Mobile logo: `assets/logo-mobile-banner.png`.
 - Public email: `info@englishstudy.club` (see `ops/EMAIL-ROUTING.md`).
 - Public place name: **Nava**. The street address is given only when a place is confirmed. It is not on the marketing pages.
 - WhatsApp `644 852 762` stays public, for adults. Prueba de nivel: embedded Google Form. Contact is email, WhatsApp, and the Google Form.
